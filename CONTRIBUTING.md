@@ -52,4 +52,4 @@ uv build --out-dir dist
 
 The kit builder uses uv to install the wheel in a new environment. It checks all four sample applications and runs the extracted kit's tests. The release checker inspects the source distribution, wheel and ZIP and verifies documentation links. Use a fresh output directory when comparing a new release. These commands do not upload artifacts.
 
-Run the [Docker first start](docs/deployment/docker.md#first-start) against an empty volume, restart and verify that the same workspace is still present. The GitHub workflow uses a separate Compose project for this test.
+If you are developing on Windows, use WSL or another POSIX-compatible shell to run these commands.
