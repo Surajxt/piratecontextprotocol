@@ -222,3 +222,4 @@ We welcome new applications and independent implementations. If you’re interes
 See [CONTRIBUTING.md](CONTRIBUTING.md) to set up a development environment and submit changes.
 
 [Report a security vulnerability](SECURITY.md) · [MIT license](LICENSE) · [pcp.cx](https://pcp.cx/) · [Documentation for agents](https://pcp.cx/llms.txt)
+## updated via mobile 
